@@ -1,6 +1,6 @@
 # Decision-Focused Day-Ahead Electricity Price Forecasting for Australia's National Electricity Market
 
-**Author:** Shubham Dubey
+**Author:** Shubham Dubey ([shubham30992@gmail.com](mailto:shubham30992@gmail.com))
 
 **Executive summary.** This project forecasts next-day hourly electricity prices in South Australia from three years of public AEMO data and tests each forecast by the money a 1 MW / 2 MWh battery would earn from it. Over 12 months out-of-sample, LightGBM had the lowest average error (MAE $51.7/MWh, against $52.9 for ridge regression and $79.2 for a same-hour-yesterday forecast) and captured 56% of perfect-foresight revenue, against 53% and 37%. LightGBM's accuracy gain over ridge is statistically significant but its revenue gain is not, and ten days produced 49% of the revenue available in the year, which suggests that forecasts for storage should be judged and trained on decision value as well as average error.
 
